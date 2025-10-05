@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>گالری من</title>
+</head>
+<body>
+  <nav>
+    <a href="index.html">خانه</a> |
+    <a href="gallery.html">گالری</a> |
+    <a href="research.html">تحقیق</a>
+  </nav>
+
+  <h1>گالری تصاویر</h1>
+
+  <div>
+    <img src="" alt="پیتزا" width="250">
+    <p>غذای مورد علاقه من: پیتزا</p>
+  </div>
+
+  <div>
+    <img src="" alt="ماشین" width="250">
+    <p>ماشین مورد علاقه من</p>
+  </div>
+
+  <div>
+    <img src="" alt="ونوم" width="250">
+    <p>فیلم مورد علاقه من: ونوم</p>
+  </div>
+</body>
+</html>
